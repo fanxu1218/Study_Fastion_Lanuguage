@@ -33,9 +33,9 @@ public void ResumeGame() => Time.timeScale = 1f;
 
 ## 时效校验
 
-时效校验：2026-09-30（Unity 6.6；`Time.timeScale` 当前脚本 API 未见废弃标记。）
+时效校验：2026-12-28（Unity 6.7 LTS；`Time.timeScale` 当前脚本 API 未见废弃标记。）
 
 ## 官方参考
 
-- [官方文档](https://docs.unity3d.com/ScriptReference/Time-timeScale.html)
+- [官方文档](https://docs.unity.com/en-us/engine/6000.7/script-reference/unityengine/time/timescale)
 
